@@ -33,7 +33,7 @@ The exact implementation and dependency versions are subject to repository audit
 
 ## Getting involved
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) and check the open issues. Before contributing code, please discuss substantial changes in an issue.
+Start at the [volunteer contributor call](https://github.com/javad1234567899876/ChessMentor/issues/7), or choose a concrete [starter task](https://github.com/javad1234567899876/ChessMentor/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). Read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting code. Before contributing substantial changes, please discuss them in an issue.
 
 ## Licensing
 
