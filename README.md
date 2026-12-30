@@ -30,6 +30,7 @@ The exact implementation and dependency versions are subject to repository audit
 - `ROADMAP.md` — proposed development milestones.
 - `CONTRIBUTING.md` — how to contribute.
 - `docs/RECRUITMENT.md` — volunteer recruitment text.
+- `docs/OUTREACH_PLAYBOOK.md` — researched contributor channels, community rules, and outreach log.
 
 ## Getting involved
 
