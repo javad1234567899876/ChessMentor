@@ -17,6 +17,8 @@ The goal is not to overwhelm learners with engine lines. We want clear explanati
 
 ## Start here
 
+For researched community channels and outreach status, see [OUTREACH_PLAYBOOK.md](OUTREACH_PLAYBOOK.md).
+
 The central [volunteer contributor call](https://github.com/javad1234567899876/ChessMentor/issues/7) explains the project status and invites interested people to introduce themselves.
 
 Specific starter tasks:
